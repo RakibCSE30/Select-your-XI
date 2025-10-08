@@ -7,7 +7,7 @@ const Hero = ({ handleAddCoin }) => {
         <div className="relative shadow-xl flex justify-center items-center min-h-screen">
             {/* Hero Image */}
             <img
-                className="rounded-2xl shadow-cyan-900 md:max-w-6xl w-full h-auto"
+                className="rounded-2xl   md:max-w-6xl w-full h-auto"
                 src={heroLogo}
                 alt=""
             />
@@ -20,7 +20,7 @@ const Hero = ({ handleAddCoin }) => {
                 </p>
                 <p className="my-3 opacity-40   text-center">Beyond Boundaries Beyond Limits</p>
                 <span className="border-2 px-2 py-2 rounded-xl mt-4 bg-white/70">
-                    <button onClick={() =>handleAddCoin (6000000)} className="bg-yellow-300 p-2 rounded-xl font-bold hover:bg-amber-200">
+                    <button onClick={() =>handleAddCoin (6000000)} className="bg-[#E7FE29] p-2 rounded-xl font-bold hover:bg-amber-200">
                         Claim Free Credit
                     </button>
 

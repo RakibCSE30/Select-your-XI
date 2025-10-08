@@ -4,6 +4,8 @@ import { useState } from 'react'
 import './App.css'
 import Header from './Component/Header/Header'
 import Hero from './Component/Main/Hero'
+import Players from './Component/Players/Players';
+import Player from './Component/Player/Player';
 
 function App() {
   const [coinAdd,setCoinAdd]= useState(0);
@@ -24,6 +26,9 @@ function App() {
           handleAddCoin={handleAddCoin}
           
           ></Hero>
+          
+
+          <Players></Players>
         </div>
        
     </>
