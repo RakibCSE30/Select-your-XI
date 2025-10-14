@@ -87,10 +87,10 @@ const Footer = () => {
 
         // </div>
 
-        <div className="relative">
+        <div className="relative  ">
 
             {/* ✅ Subscribe Box */}
-            <div className="absolute left-1/2 -translate-x-1/2 -top-40 border-2 border-slate-100 bg-white p-4 rounded-xl w-[90%] md:max-w-[900px] shadow-lg">
+            <div className="absolute   left-1/2 -translate-x-1/2 -top-40 border-2 border-slate-100 bg-white p-4 rounded-xl w-[90%] md:max-w-[900px] shadow-lg">
                 <div className="bg-gradient-to-r from-blue-100 to-yellow-300 p-10 rounded-xl flex justify-center items-center">
                     <form className="text-center">
                         <h6 className="font-bold mb-2 pt-15 text-xl text-black">
